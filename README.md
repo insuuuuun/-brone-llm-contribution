@@ -1,6 +1,3 @@
-# -brone-llm-contribution
-BRONE Talk — LLM, RAG experiments, and research contributions
-
 # BRONE — Brawijaya ONE
 
 ## About the Project
